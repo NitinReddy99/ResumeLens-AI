@@ -1,0 +1,24 @@
+Alex Chen
+San Francisco, CA | alex.chen.dev@example.com | +1 (555) 234-5678 | github.com/alexchen-dev
+
+SUMMARY:
+Senior Full Stack Engineer with 6 years of experience building scalable enterprise web applications. Specialized in React, TypeScript, Node.js microservices, Docker containerization, and AWS serverless architecture.
+
+TECHNICAL SKILLS:
+- Languages: JavaScript, TypeScript, Python, SQL, HTML5, CSS3
+- Frontend: React, Redux, Next.js, Tailwind CSS, Jest
+- Backend & Cloud: Node.js, Express, PostgreSQL, MongoDB, Redis, REST API, GraphQL, Docker, AWS (ECS, Lambda, S3)
+- DevOps & Tools: Git, GitHub Actions, CI/CD, Microservices, Agile/Scrum
+
+WORK EXPERIENCE:
+Senior Software Engineer | TechScale Solutions (2022 - Present)
+- Led team of 5 engineers building cloud-native SaaS dashboard in React, TypeScript, and Node.js.
+- Reduced API response latency by 42% by implementing PostgreSQL query indexing and Redis caching.
+- Architected CI/CD pipelines deploying Docker containers to AWS ECS.
+
+Full Stack Engineer | Apex Digital (2018 - 2022)
+- Built real-time collaborative workspace using React, Redux, and Express REST APIs.
+- Designed relational SQL schema storing millions of user metrics.
+
+EDUCATION:
+B.S. in Computer Science | University of California, Berkeley (2018)

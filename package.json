@@ -1,0 +1,21 @@
+{
+  "name": "smart-resume-screener-root",
+  "version": "1.0.0",
+  "description": "Smart Resume Screener Platform - Fullstack LLM-Powered Application",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "start:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "resume-screener",
+    "llm",
+    "gemini-api",
+    "react",
+    "express",
+    "ai-matching"
+  ],
+  "author": "",
+  "license": "MIT"
+}

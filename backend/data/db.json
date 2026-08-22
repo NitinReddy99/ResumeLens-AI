@@ -1,0 +1,405 @@
+{
+  "resumes": [
+    {
+      "id": "res_sample_marcus",
+      "candidateName": "Marcus Vance",
+      "email": "marcus.vance.junior@example.com",
+      "phone": "+1 (555) 987-6543",
+      "skills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Node.js",
+        "Git",
+        "SQL"
+      ],
+      "estimatedYearsExperience": 1,
+      "educationLevel": "Associate Degree in Web Development",
+      "rawText": "Marcus Vance\nSeattle, WA | marcus.vance.junior@example.com | +1 (555) 987-6543\n\nSUMMARY:\nJunior Developer with 1 year of internship experience in JavaScript, HTML, CSS, and basic Node.js API development.\n\nEXPERIENCE:\nSoftware Engineering Intern | ByteCode Inc (2023 - 2024)\n- Fixed frontend bugs and assisted in writing REST API unit tests.\n\nEDUCATION:\nAssociate Degree in Software Engineering | Seattle Community College (2023)",
+      "createdAt": "2026-08-22T17:18:58.097Z",
+      "updatedAt": "2026-08-22T17:18:58.097Z"
+    },
+    {
+      "id": "res_sample_sarah",
+      "candidateName": "Sarah Jenkins",
+      "email": "sarah.j.frontend@example.com",
+      "phone": "+1 (555) 345-6789",
+      "skills": [
+        "React",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Redux",
+        "Jest",
+        "Figma",
+        "Git"
+      ],
+      "estimatedYearsExperience": 5,
+      "educationLevel": "Bachelor's Degree in Interaction Design",
+      "rawText": "Sarah Jenkins\nAustin, TX | sarah.j.frontend@example.com | +1 (555) 345-6789\n\nSUMMARY:\nLead Frontend Developer specializing in React, UI/UX accessibility, Tailwind CSS, and frontend state management.\n\nWORK EXPERIENCE:\nLead Frontend Developer | UI Craft Studios (2021 - Present)\n- Crafted responsive web components and visual analytics dashboards for Fortune 500 clients.\n- Enforced WCAG 2.1 AAA accessibility standards across React applications.\n\nEDUCATION:\nB.S. in Graphic & Web Design | University of Texas at Austin (2019)",
+      "createdAt": "2026-08-22T17:18:58.096Z",
+      "updatedAt": "2026-08-22T17:18:58.096Z"
+    },
+    {
+      "id": "res_sample_priya",
+      "candidateName": "Priya Sharma",
+      "email": "priya.sharma.ai@example.com",
+      "phone": "+1 (555) 876-5432",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "Gemini",
+        "LLM",
+        "FastAPI",
+        "Docker",
+        "GCP",
+        "Machine Learning",
+        "NLP",
+        "SQL",
+        "Git"
+      ],
+      "estimatedYearsExperience": 4,
+      "educationLevel": "Master's Degree in Artificial Intelligence",
+      "rawText": "Priya Sharma\nNew York, NY | priya.sharma.ai@example.com | +1 (555) 876-5432\n\nSUMMARY:\nAI Platform Engineer with 4 years of experience delivering LLM solutions, RAG pipelines, and high-throughput Python backend APIs. Skilled in PyTorch, Gemini API, FastAPI, Docker, and GCP.\n\nWORK EXPERIENCE:\nAI Research Engineer | NeuralData Labs (2022 - Present)\n- Developed automated document parsing pipeline using Gemini LLM and Python FastAPI.\n- Optimized vector similarity search indices using FAISS and Dockerized containers deployed on Google Cloud Platform.\n\nData Scientist & Developer | Cognition Analytics (2020 - 2022)\n- Trained custom NLP sentiment classification models using PyTorch achieving 94% accuracy.\n\nEDUCATION:\nM.S. in Computer Science (Focus on AI) | Columbia University (2020)",
+      "createdAt": "2026-08-22T17:18:58.095Z",
+      "updatedAt": "2026-08-22T17:18:58.095Z"
+    },
+    {
+      "id": "res_sample_alex",
+      "candidateName": "Alex Chen",
+      "email": "alex.chen.dev@example.com",
+      "phone": "+1 (555) 234-5678",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "REST API",
+        "GraphQL",
+        "Git"
+      ],
+      "estimatedYearsExperience": 6,
+      "educationLevel": "Bachelor's Degree in Computer Science",
+      "rawText": "Alex Chen\nSan Francisco, CA | alex.chen.dev@example.com | +1 (555) 234-5678 | github.com/alexchen-dev\n\nSUMMARY:\nSenior Full Stack Engineer with 6 years of experience building scalable enterprise web applications. Specialized in React, TypeScript, Node.js microservices, Docker containerization, and AWS serverless architecture.\n\nWORK EXPERIENCE:\nSenior Software Engineer | TechScale Solutions (2022 - Present)\n- Led team of 5 engineers building cloud-native SaaS dashboard in React, TypeScript, and Node.js.\n- Reduced API response latency by 42% by implementing PostgreSQL query indexing and Redis caching.\n- Architected CI/CD pipelines deploying Docker containers to AWS ECS.\n\nFull Stack Engineer | Apex Digital (2018 - 2022)\n- Built real-time collaborative workspace using React, Redux, and Express REST APIs.\n- Designed relational SQL schema storing millions of user metrics.\n\nEDUCATION:\nB.S. in Computer Science | University of California, Berkeley (2018)",
+      "createdAt": "2026-08-22T17:18:58.094Z",
+      "updatedAt": "2026-08-22T17:18:58.094Z"
+    }
+  ],
+  "jobDescriptions": [
+    {
+      "id": "jd_sample_ai_ml",
+      "title": "AI / ML Platform Engineer",
+      "department": "Artificial Intelligence",
+      "description": "Join our AI Innovation team to deploy, fine-tune, and optimize large language models (LLMs) and predictive analytics pipelines.\nResponsibilities:\n- Integrate Gemini, PyTorch, and LangChain into production applications.\n- Build resilient data processing pipelines and RESTful backend microservices.\n- Optimize inference speed, vector embeddings, and semantic search indices.\n\nRequirements:\n- 3+ years experience with Python, PyTorch, TensorFlow, or LLM APIs.\n- Experience with FastAPI/Flask, Docker, Vector Databases, and Cloud AI platforms (GCP/AWS).",
+      "requiredSkills": [
+        "Python",
+        "PyTorch",
+        "Gemini",
+        "LLM",
+        "FastAPI",
+        "Docker",
+        "GCP",
+        "REST API"
+      ],
+      "minYearsExperience": 3,
+      "minEducation": "Master's Degree",
+      "createdAt": "2026-08-22T17:18:58.092Z",
+      "updatedAt": "2026-08-22T17:18:58.092Z"
+    },
+    {
+      "id": "jd_sample_fullstack",
+      "title": "Senior Full Stack Engineer",
+      "department": "Core Engineering",
+      "description": "We are looking for a Senior Full Stack Engineer to architect and build high-performance web applications.\nResponsibilities:\n- Build responsive, interactive frontends using React, TypeScript, and modern CSS frameworks.\n- Design scalable backend microservices and REST/GraphQL APIs with Node.js/Express and Python.\n- Work with relational (PostgreSQL) and NoSQL (MongoDB/Redis) databases.\n- Deploy and manage cloud infrastructure using Docker, AWS, and CI/CD pipelines.\n\nRequirements:\n- 4+ years of professional full-stack development experience.\n- Strong proficiency in React, Node.js, TypeScript, SQL, Docker, and AWS.\n- Bachelor's degree in Computer Science or equivalent practical experience.",
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "SQL",
+        "Docker",
+        "AWS",
+        "REST API"
+      ],
+      "minYearsExperience": 4,
+      "minEducation": "Bachelor's Degree",
+      "createdAt": "2026-08-22T17:18:58.091Z",
+      "updatedAt": "2026-08-22T17:18:58.091Z"
+    }
+  ],
+  "screenings": [
+    {
+      "id": "scr_sample_marcus",
+      "resumeId": "res_sample_marcus",
+      "jdId": "jd_sample_fullstack",
+      "candidateName": "Marcus Vance",
+      "email": "marcus.vance.junior@example.com",
+      "phone": "+1 (555) 987-6543",
+      "jdTitle": "Senior Full Stack Engineer",
+      "overallScore": 5.3,
+      "fitLevel": "Potential Fit",
+      "scoreBreakdown": {
+        "technicalSkillsScore": 4,
+        "experienceScore": 4.5,
+        "educationScore": 8,
+        "domainRelevanceScore": 7.5
+      },
+      "matchedSkills": [
+        "Node.js",
+        "SQL",
+        "REST API"
+      ],
+      "missingRequiredSkills": [
+        "React",
+        "TypeScript",
+        "Express",
+        "Docker",
+        "AWS"
+      ],
+      "bonusSkills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Git"
+      ],
+      "keyStrengths": [
+        "Strong overlap in core required skills: Node.js, SQL, REST API.",
+        "Brings additional technical competencies in JavaScript, HTML5, CSS3."
+      ],
+      "skillGaps": [
+        "Noticeable absence of key required skill(s): React, TypeScript, Express, Docker, AWS.",
+        "Slightly below target experience threshold (Found 1 yrs vs 4 yrs requested)."
+      ],
+      "justification": "The candidate Marcus Vance scores 5.3/10 overall for the Senior Full Stack Engineer position. The applicant demonstrates 3 out of 8 core target skills (Node.js, SQL, REST API). Their background reflects approximately 1 years of experience with education level evaluated as Associate Degree in Web Development. To improve alignment, the candidate would benefit from additional exposure to React, TypeScript, Express, Docker, AWS.",
+      "recommendedInterviewQuestions": [
+        {
+          "question": "Our stack relies heavily on React. Although it is not explicitly listed in your resume, do you have any relevant project experience or familiarity with React?",
+          "focusArea": "Skill Gap Verification (React)",
+          "rationale": "Validates candidate adaptability regarding missing requirement."
+        },
+        {
+          "question": "Can you walk us through a recent project where you architected a solution using Node.js? What were the main performance or scalability challenges?",
+          "focusArea": "Deep-Dive technical experience in Node.js",
+          "rationale": "Assesses depth of knowledge in primary claimed skill."
+        },
+        {
+          "question": "Describe a situation where a system you designed experienced high traffic or latency issues. How did you diagnose and optimize it?",
+          "focusArea": "System Architecture & Troubleshooting",
+          "rationale": "Evaluates real-world engineering problem solving abilities."
+        }
+      ],
+      "engineUsed": "Semantic Engine (Offline Mode)",
+      "isShortlisted": false,
+      "statusNotes": "",
+      "createdAt": "2026-08-22T17:18:58.103Z",
+      "updatedAt": "2026-08-22T17:18:58.103Z"
+    },
+    {
+      "id": "scr_sample_sarah",
+      "resumeId": "res_sample_sarah",
+      "jdId": "jd_sample_fullstack",
+      "candidateName": "Sarah Jenkins",
+      "email": "sarah.j.frontend@example.com",
+      "phone": "+1 (555) 345-6789",
+      "jdTitle": "Senior Full Stack Engineer",
+      "overallScore": 5.7,
+      "fitLevel": "Potential Fit",
+      "scoreBreakdown": {
+        "technicalSkillsScore": 2,
+        "experienceScore": 8.5,
+        "educationScore": 8,
+        "domainRelevanceScore": 7.5
+      },
+      "matchedSkills": [
+        "React"
+      ],
+      "missingRequiredSkills": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "SQL",
+        "Docker",
+        "AWS",
+        "REST API"
+      ],
+      "bonusSkills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Redux",
+        "Jest",
+        "Figma",
+        "Git"
+      ],
+      "keyStrengths": [
+        "Strong overlap in core required skills: React.",
+        "Demonstrated 5+ years of practical experience meeting standard seniority requirements.",
+        "Brings additional technical competencies in JavaScript, HTML5, CSS3."
+      ],
+      "skillGaps": [
+        "Noticeable absence of key required skill(s): TypeScript, Node.js, Express, SQL, Docker, AWS, REST API."
+      ],
+      "justification": "The candidate Sarah Jenkins scores 5.7/10 overall for the Senior Full Stack Engineer position. The applicant demonstrates 1 out of 8 core target skills (React). Their background reflects approximately 5 years of experience with education level evaluated as Bachelor's Degree in Interaction Design. To improve alignment, the candidate would benefit from additional exposure to TypeScript, Node.js, Express, SQL, Docker, AWS, REST API.",
+      "recommendedInterviewQuestions": [
+        {
+          "question": "Our stack relies heavily on TypeScript. Although it is not explicitly listed in your resume, do you have any relevant project experience or familiarity with TypeScript?",
+          "focusArea": "Skill Gap Verification (TypeScript)",
+          "rationale": "Validates candidate adaptability regarding missing requirement."
+        },
+        {
+          "question": "Can you walk us through a recent project where you architected a solution using React? What were the main performance or scalability challenges?",
+          "focusArea": "Deep-Dive technical experience in React",
+          "rationale": "Assesses depth of knowledge in primary claimed skill."
+        },
+        {
+          "question": "Describe a situation where a system you designed experienced high traffic or latency issues. How did you diagnose and optimize it?",
+          "focusArea": "System Architecture & Troubleshooting",
+          "rationale": "Evaluates real-world engineering problem solving abilities."
+        }
+      ],
+      "engineUsed": "Semantic Engine (Offline Mode)",
+      "isShortlisted": false,
+      "statusNotes": "",
+      "createdAt": "2026-08-22T17:18:58.102Z",
+      "updatedAt": "2026-08-22T17:18:58.102Z"
+    },
+    {
+      "id": "scr_sample_priya",
+      "resumeId": "res_sample_priya",
+      "jdId": "jd_sample_fullstack",
+      "candidateName": "Priya Sharma",
+      "email": "priya.sharma.ai@example.com",
+      "phone": "+1 (555) 876-5432",
+      "jdTitle": "Senior Full Stack Engineer",
+      "overallScore": 6.3,
+      "fitLevel": "Potential Fit",
+      "scoreBreakdown": {
+        "technicalSkillsScore": 3,
+        "experienceScore": 8.5,
+        "educationScore": 9.5,
+        "domainRelevanceScore": 7.5
+      },
+      "matchedSkills": [
+        "SQL",
+        "Docker"
+      ],
+      "missingRequiredSkills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "AWS",
+        "REST API"
+      ],
+      "bonusSkills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "Gemini",
+        "LLM",
+        "FastAPI",
+        "GCP",
+        "Machine Learning",
+        "NLP",
+        "Git"
+      ],
+      "keyStrengths": [
+        "Strong overlap in core required skills: SQL, Docker.",
+        "Demonstrated 4+ years of practical experience meeting standard seniority requirements.",
+        "Brings additional technical competencies in Python, PyTorch, TensorFlow."
+      ],
+      "skillGaps": [
+        "Noticeable absence of key required skill(s): React, TypeScript, Node.js, Express, AWS, REST API."
+      ],
+      "justification": "The candidate Priya Sharma scores 6.3/10 overall for the Senior Full Stack Engineer position. The applicant demonstrates 2 out of 8 core target skills (SQL, Docker). Their background reflects approximately 4 years of experience with education level evaluated as Master's Degree in Artificial Intelligence. To improve alignment, the candidate would benefit from additional exposure to React, TypeScript, Node.js, Express, AWS, REST API.",
+      "recommendedInterviewQuestions": [
+        {
+          "question": "Our stack relies heavily on React. Although it is not explicitly listed in your resume, do you have any relevant project experience or familiarity with React?",
+          "focusArea": "Skill Gap Verification (React)",
+          "rationale": "Validates candidate adaptability regarding missing requirement."
+        },
+        {
+          "question": "Can you walk us through a recent project where you architected a solution using SQL? What were the main performance or scalability challenges?",
+          "focusArea": "Deep-Dive technical experience in SQL",
+          "rationale": "Assesses depth of knowledge in primary claimed skill."
+        },
+        {
+          "question": "Describe a situation where a system you designed experienced high traffic or latency issues. How did you diagnose and optimize it?",
+          "focusArea": "System Architecture & Troubleshooting",
+          "rationale": "Evaluates real-world engineering problem solving abilities."
+        }
+      ],
+      "engineUsed": "Semantic Engine (Offline Mode)",
+      "isShortlisted": false,
+      "statusNotes": "",
+      "createdAt": "2026-08-22T17:18:58.101Z",
+      "updatedAt": "2026-08-22T17:18:58.101Z"
+    },
+    {
+      "id": "scr_sample_alex",
+      "resumeId": "res_sample_alex",
+      "jdId": "jd_sample_fullstack",
+      "candidateName": "Alex Chen",
+      "email": "alex.chen.dev@example.com",
+      "phone": "+1 (555) 234-5678",
+      "jdTitle": "Senior Full Stack Engineer",
+      "overallScore": 9.2,
+      "fitLevel": "Strong Fit",
+      "scoreBreakdown": {
+        "technicalSkillsScore": 10,
+        "experienceScore": 9.5,
+        "educationScore": 8,
+        "domainRelevanceScore": 8
+      },
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "SQL",
+        "Docker",
+        "AWS",
+        "REST API"
+      ],
+      "missingRequiredSkills": [],
+      "bonusSkills": [
+        "PostgreSQL",
+        "GraphQL",
+        "Git"
+      ],
+      "keyStrengths": [
+        "Strong overlap in core required skills: React, TypeScript, Node.js, Express.",
+        "Demonstrated 6+ years of practical experience meeting standard seniority requirements.",
+        "Brings additional technical competencies in PostgreSQL, GraphQL, Git."
+      ],
+      "skillGaps": [
+        "No significant skill gaps identified against primary requirements."
+      ],
+      "justification": "The candidate Alex Chen scores 9.2/10 overall for the Senior Full Stack Engineer position. The applicant demonstrates 8 out of 8 core target skills (React, TypeScript, Node.js, Express, SQL, Docker, AWS, REST API). Their background reflects approximately 6 years of experience with education level evaluated as Bachelor's Degree in Computer Science. The candidate meets all key required technical criteria.",
+      "recommendedInterviewQuestions": [
+        {
+          "question": "Can you walk us through a recent project where you architected a solution using React? What were the main performance or scalability challenges?",
+          "focusArea": "Deep-Dive technical experience in React",
+          "rationale": "Assesses depth of knowledge in primary claimed skill."
+        },
+        {
+          "question": "Describe a situation where a system you designed experienced high traffic or latency issues. How did you diagnose and optimize it?",
+          "focusArea": "System Architecture & Troubleshooting",
+          "rationale": "Evaluates real-world engineering problem solving abilities."
+        }
+      ],
+      "engineUsed": "Semantic Engine (Offline Mode)",
+      "isShortlisted": true,
+      "statusNotes": "",
+      "createdAt": "2026-08-22T17:18:58.099Z",
+      "updatedAt": "2026-08-22T17:18:58.099Z"
+    }
+  ]
+}

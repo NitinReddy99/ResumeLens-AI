@@ -1,0 +1,21 @@
+Priya Sharma
+New York, NY | priya.sharma.ai@example.com | +1 (555) 876-5432
+
+SUMMARY:
+AI Platform Engineer with 4 years of experience delivering LLM solutions, RAG pipelines, and high-throughput Python backend APIs. Skilled in PyTorch, Gemini API, FastAPI, Docker, and GCP.
+
+TECHNICAL SKILLS:
+- Languages & Frameworks: Python, PyTorch, TensorFlow, FastAPI, Flask, SQL, C++
+- AI & LLM: Gemini API, LangChain, LlamaIndex, Vector Databases (FAISS, Pinecone), HuggingFace
+- Cloud & Infrastructure: GCP, AWS, Docker, Kubernetes, CI/CD, Git
+
+WORK EXPERIENCE:
+AI Research Engineer | NeuralData Labs (2022 - Present)
+- Developed automated document parsing pipeline using Gemini LLM and Python FastAPI.
+- Optimized vector similarity search indices using FAISS and Dockerized containers deployed on Google Cloud Platform.
+
+Data Scientist & Developer | Cognition Analytics (2020 - 2022)
+- Trained custom NLP sentiment classification models using PyTorch achieving 94% accuracy.
+
+EDUCATION:
+M.S. in Computer Science (Focus on AI) | Columbia University (2020)
