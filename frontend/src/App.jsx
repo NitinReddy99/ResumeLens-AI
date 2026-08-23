@@ -164,7 +164,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans">
+    <div className="min-h-screen bg-[#090D16] bg-grid-pattern text-slate-100 flex flex-col font-sans relative overflow-x-hidden">
+      {/* Background ambient lighting blur spots */}
+      <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-violet-600/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+      <div className="absolute top-1/3 right-1/4 w-[400px] h-[400px] bg-cyan-600/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+
       {/* Top Header Navbar */}
       <Navbar
         activeTab={activeTab}
@@ -179,7 +183,7 @@ export default function App() {
       <main className="flex-1 max-w-7xl w-full mx-auto p-4 lg:p-8 space-y-6">
         {/* Backend offline warning if any */}
         {backendStatus === 'error' && (
-          <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold flex items-center justify-between">
+          <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold flex items-center justify-between shadow-lg">
             <span>⚠️ Backend server API is offline or unreachable at http://localhost:5000</span>
             <button onClick={loadInitialData} className="px-3 py-1 bg-amber-500/20 rounded-lg hover:bg-amber-500/30">
               Retry Connection
@@ -246,8 +250,12 @@ export default function App() {
       )}
 
       {/* Minimal Footer */}
-      <footer className="border-t border-slate-900 py-6 px-4 text-center text-xs text-slate-500">
-        Smart Resume Screener Platform • Production-Grade AI Talent Acquisition Architecture
+      <footer className="border-t border-white/10 py-6 px-4 text-center text-xs text-slate-400 font-medium">
+        <p className="flex items-center justify-center gap-2">
+          <span>ResumeLens AI</span>
+          <span>•</span>
+          <span>Autonomous Candidate Intelligence & Semantic Matching Platform</span>
+        </p>
       </footer>
     </div>
   );

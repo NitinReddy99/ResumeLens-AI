@@ -20,7 +20,7 @@ app.get('/api/health', (req, res) => {
   res.json({
     status: 'online',
     timestamp: new Date().toISOString(),
-    service: 'Smart Resume Screener Backend API',
+    service: 'ResumeLens AI Backend API',
     geminiConfigured: !!process.env.GEMINI_API_KEY
   });
 });
@@ -37,7 +37,7 @@ app.use((err, req, res, next) => {
 // Start Server
 app.listen(PORT, () => {
   console.log(`=================================================`);
-  console.log(`🚀 Smart Resume Screener API running on port ${PORT}`);
+  console.log(`🚀 ResumeLens AI API running on port ${PORT}`);
   console.log(`🔗 Health Check: http://localhost:${PORT}/api/health`);
   console.log(`=================================================`);
 });
